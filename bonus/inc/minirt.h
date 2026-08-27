@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   minirt.h                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bebrandt <benoit.brandt@proton.me>         +#+  +:+       +#+        */
+/*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/12 11:23:05 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/22 22:41:26 by bebrandt         ###   ########.fr       */
+/*   Updated: 2026/08/27 17:42:02 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,8 +44,8 @@
 //	OS specifics
 # ifdef __APPLE__
 #  include "macos_keycodes.h"
-#  define DEFAULT_WIN_WIDTH 960
-#  define DEFAULT_WIN_HEIGHT 720
+#  define DEFAULT_WIN_WIDTH 1600
+#  define DEFAULT_WIN_HEIGHT 900
 # endif
 
 # ifdef __linux__
