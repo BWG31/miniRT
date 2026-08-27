@@ -1,45 +1,59 @@
-# Goals
+# miniRT - Our first Ray-Tracer, in C
 
-The goal of this program is to generate images using the Raytracing protocol. Those computer-generated images will each represent a scene, as seen from a specific angle and position, defined by simple geometric objects, and each with its own lighting system.
+## Overview
 
-## Rules
+This project was made by `bgolding` & `bebrandt` in the context of the 42 curriculum.
 
-  ### Forbidden
-  
+It is a self-made ray-tracing renderer program that generates still images from a scene defined via text-based configuration.
 
-## Bonus
+All code & libraries were created in the context of this project with the exception of:
 
- 
-# Result :slot_machine:
+- mlx (Minilibx), a pre-existing thin wrapper around the X11 graphical interface. Providing the following utilities:
+	- Handling the creation and destruction of:
+		- Display window
+		- Blank images (array of pixels)
+	- Providing the interface to set a given pixel color within an image
 
+## Key Features
 
-# Usage
+- A custom "graphics" library to cover mathematical functions (matrices, tuples, etc) and color conversions.
+- Helper libraries (libft & libdlist) of our own creation (prior project to recreate a lot of the C Standard Library).
+- Multi-threaded adaptive rendering.
+- Basic shapes handled (Cube, Cylinder, Plane, Sphere)
+- Basic light management (ambiant, spot, shadows, diffuse)
+- Visual FX (Specular, reflection, refraction, transparency)
+- Object-like C programming via the use of struct vtables
+- Responsive parsing and error reporting of the scene config files
+- Adaptive configurations for:
+	- Reflective depth (number of reflections calculated per ray)
+	- Refractive depth (numnber of refractions calculated per ray)
+	- Anti aliasing (Off|Medium|High)
+- Interactive *Editor* mode to change elements of the scene interactively
 
-``make``
+## Compatibility
 
-Run the program with 
+This program is compatible with MacOS and Linux (tested on ubuntu based distros).
+
+## Installation
+
+Clone the repo and build with:
+
 ```bash
-./
+make
 ```
 
-Return exemple:
+## Usage
 
-```text
-....
-```
-
-# Advance usage
-
-``make``
-
-Run the program
+Execute from CLI with the following command:
 
 ```bash
-./
+./miniRT <scene>
 ```
 
-Return exemple:
+The <scene> is a `.rt` file with the desired configuration.
 
-```text
-....
-```
+Many example scenes are provided in the `/scenes` folder at the root of the project.
+
+## Examples
+
+TODO
