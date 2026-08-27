@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/18 14:03:49 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/18 15:11:41 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/28 01:12:32 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,7 +30,7 @@ void	update_progress(t_data *data, int tile_finished)
 
 	if (print_mutex(MTX_LOCK) != 0)
 	{
-		ft_printf("\r\r\r");
+		ft_printf("\r");
 		return ;
 	}
 	if (tile_finished)

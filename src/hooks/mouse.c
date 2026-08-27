@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/08/06 17:39:23 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/22 18:55:55 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/28 00:35:24 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ static int	stoi(float scalar)
 
 static void	print_rgb(t_color c)
 {
-	printf("RGB [%d %d %d]\n", stoi(c.red), stoi(c.green), stoi(c.blue));
+	ft_printf("RGB [%d %d %d]\n", stoi(c.red), stoi(c.green), stoi(c.blue));
 }
 
 static void	print_selected_shape(void)

@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/10/20 17:11:53 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/23 11:00:59 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/28 00:35:14 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,12 +32,12 @@ static void	print_mode_toggle(int previous_mode)
 
 	if (new_mode == MODE_BASE)
 	{
-		printf("%s mode OFF\n", control_modes[previous_mode]);
+		ft_printf("%s mode OFF\n", control_modes[previous_mode]);
 		if (previous_mode >= MODE_CAMERA && previous_mode <= MODE_LIGHT)
 			ft_printf("Exiting EDITOR mode\n");
 	}
 	else
-		printf("%s mode ON\n", control_modes[new_mode]);
+		ft_printf("%s mode ON\n", control_modes[new_mode]);
 }
 
 int	toggle_mode(int new_mode)

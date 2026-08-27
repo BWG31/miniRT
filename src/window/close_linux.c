@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/19 18:26:04 by bgolding          #+#    #+#             */
-/*   Updated: 2024/08/27 15:50:33 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/28 00:35:48 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	close_minirt(t_data *data)
 {
-	printf("Closing miniRT ...\n");
+	ft_printf("Closing miniRT ...\n");
 	mlx_loop_end(data->mlx->xvar);
 	return (0);
 }

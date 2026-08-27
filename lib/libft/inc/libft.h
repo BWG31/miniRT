@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2023/10/24 14:06:32 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/16 13:44:36 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/28 01:25:00 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,7 +79,7 @@ void	ft_lstclear(t_list **lst, void (*del)(void *));
 void	ft_lstiter(t_list *lst, void (*f)(void *));
 t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *));
 int		ft_printf(const char *f_string, ...);
-int		i_put_conversion(va_list args, const char *f_string);
+int		i_put_conversion(va_list *args, const char *f_string);
 int		i_put_char(char c);
 int		i_put_str(char *s);
 int		i_put_ptr(void *p);

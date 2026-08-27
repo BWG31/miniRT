@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/12 11:49:38 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/18 13:47:51 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/28 01:10:31 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -80,10 +80,10 @@ void	exit_error(t_data *data, char *message)
 		else
 			ft_putendl_fd(message, STDERR_FILENO);
 	}
-	printf("%s\n", message);
+	ft_printf("%s\n", message);
 	if (data->fd.stderr_cpy >= 0)
-		printf("%s : %s\n", ERR_LOG_INFO, ERR_LOG_FILE);
-	printf("%s\n", EXIT_ERR_MSG);
+		ft_printf("%s : %s\n", ERR_LOG_INFO, ERR_LOG_FILE);
+	ft_printf("%s\n", EXIT_ERR_MSG);
 	destroy_data(data);
 	exit(EXIT_FAILURE);
 }
