@@ -19,3 +19,6 @@ test_miniRT
 .vscode/
 *.log
 
+# Local image saves
+
+media/saves/

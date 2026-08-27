@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/12 11:23:05 by bgolding          #+#    #+#             */
-/*   Updated: 2026/08/27 17:42:02 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/27 22:17:49 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,6 +40,7 @@
 
 //	DEFINES
 # define WINDOW_NAME "miniRT"
+# define SAVE_FOLDER "./media/saves/"
 
 //	OS specifics
 # ifdef __APPLE__
@@ -158,5 +159,10 @@ int			close_minirt(t_data *data);
 //	PROTOTYPES - TESTS
 
 void		print_color(t_color c, char *msg);
+
+//	PROTOTYPES - SAVE
+
+//	save_render.c
+void		save_render(t_data *data);
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/16 13:06:46 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/23 11:00:50 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/27 22:06:29 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,5 +71,7 @@ int	keypress(int keycode, t_data *data)
 		return (enter_editor_mode(data));
 	if (keycode == R_KEY)
 		toggle_mode(MODE_RENDER_SETTINGS);
+	if (keycode == K_KEY)
+		save_render(data);
 	return (0);
 }

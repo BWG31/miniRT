@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/16 10:05:50 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/23 10:34:31 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/27 22:03:36 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,6 +29,7 @@
 # define THREE_KEY 20
 # define EQUAL_KEY 24
 # define MINUS_KEY 27
+# define K_KEY 40
 # define ESC_KEY 53
 # define NP_ONE 83
 # define NP_TWO 84

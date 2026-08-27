@@ -51,6 +51,10 @@ How to use render setting mode
         Press key W to modify Refractive depth range from 0 to 20
         Press key ENTER to exit RENDER SETTINGS mode and display the modification.
 
+How to save (keep) a render as image (.ppm)
+		Press key K to save image
+		The image will be save in the '/media/saves' folder
+
 How to exit program
 
         Press key ESC

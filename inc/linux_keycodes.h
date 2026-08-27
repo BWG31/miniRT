@@ -6,7 +6,7 @@
 /*   By: bgolding <bgolding@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2024/07/12 11:27:52 by bgolding          #+#    #+#             */
-/*   Updated: 2024/10/23 10:34:57 by bgolding         ###   ########.fr       */
+/*   Updated: 2026/08/27 22:05:29 by bgolding         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@
 # define G_KEY 103
 # define C_KEY 99
 # define B_KEY 98
+# define K_KEY 107
 # define Q_KEY 113
 # define W_KEY 119
 # define E_KEY 101
