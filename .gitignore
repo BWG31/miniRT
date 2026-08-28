@@ -18,6 +18,7 @@ test_miniRT
 
 .vscode/
 *.log
+.DS_Store
 
 # Local image saves
 
