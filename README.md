@@ -70,4 +70,4 @@ Config: [glass_sphere.rt](./scenes/simple/glass_sphere.rt)
 
 ### Full Gallery
 
-[gallery](./media/demo-renderings/README.md)
+[gallery](./media/demo-renderings)
