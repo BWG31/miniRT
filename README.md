@@ -54,6 +54,20 @@ The <scene> is a `.rt` file with the desired configuration.
 
 Many example scenes are provided in the `/scenes` folder at the root of the project.
 
-## Examples
+## Render Examples
 
-TODO
+Config: [field_of_spheres_with_reflection.rt](./scenes/complex/field_of_spheres_with_reflection.rt)
+
+![field_of_spheres_with_reflection.png](./media/demo-renderings/complex/field_of_spheres_with_reflection.png)
+
+Config: [pokeball.rt](./scenes/medium/pokeball.rt)
+
+![pokeball.png](./media/demo-renderings/medium/pokeball.png)
+
+Config: [glass_sphere.rt](./scenes/simple/glass_sphere.rt)
+
+![glass_sphere.png](./media/demo-renderings/simple/glass_sphere.png)
+
+### Full Gallery
+
+[gallery](./media/demo-renderings/README.md)
