@@ -1,5 +1,9 @@
 # Render Gallery
 
+Config: [refraction_pool.rt](../../scenes/complex/refraction_pool.rt)
+
+![refraction_pool.png](./complex/refraction_pool.png)
+
 Config: [army_of_spheres.rt](../../scenes/complex/army_of_spheres.rt)
 
 ![army_of_spheres.png](./complex/army_of_spheres.png)
@@ -83,6 +87,18 @@ Config: [moon_over_water.rt](../../scenes/medium/moon_over_water.rt)
 Config: [pokeball.rt](../../scenes/medium/pokeball.rt)
 
 ![pokeball.png](./medium/pokeball.png)
+
+Config: [pokeball2.rt](../../scenes/medium/pokeball2.rt)
+
+![pokeball2.png](./medium/pokeball2.png)
+
+Config: [pokeball_rim_light.rt](../../scenes/medium/pokeball_rim_light.rt)
+
+![pokeball_rim_light.png](./medium/pokeball_rim_light.png)
+
+Config: [pokeball_water_reflection.rt](../../scenes/medium/pokeball_water_reflection.rt)
+
+![pokeball_water_reflection.png](./medium/pokeball_water_reflection.png)
 
 Config: [purple_sphere_inside_reflective_cube.rt](../../scenes/medium/purple_sphere_inside_reflective_cube.rt)
 

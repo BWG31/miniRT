@@ -60,9 +60,9 @@ Config: [field_of_spheres_with_reflection.rt](./scenes/complex/field_of_spheres_
 
 ![field_of_spheres_with_reflection.png](./media/demo-renderings/complex/field_of_spheres_with_reflection.png)
 
-Config: [pokeball.rt](./scenes/medium/pokeball.rt)
+Config: [pokeball_rim_light.rt](./scenes/medium/pokeball_rim_light.rt)
 
-![pokeball.png](./media/demo-renderings/medium/pokeball.png)
+![pokeball_rim_light.png](./media/demo-renderings/medium/pokeball_rim_light.png)
 
 Config: [glass_sphere.rt](./scenes/simple/glass_sphere.rt)
 
