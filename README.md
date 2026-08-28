@@ -64,9 +64,9 @@ Config: [pokeball_rim_light.rt](./scenes/medium/pokeball_rim_light.rt)
 
 ![pokeball_rim_light.png](./media/demo-renderings/medium/pokeball_rim_light.png)
 
-Config: [glass_sphere.rt](./scenes/simple/glass_sphere.rt)
+Config: [nested_glass_worlds.rt](./scenes/complex/nested_glass_worlds.rt)
 
-![glass_sphere.png](./media/demo-renderings/simple/glass_sphere.png)
+![nested_glass_worlds.png](./media/demo-renderings/complex/nested_glass_worlds.png)
 
 ### Full Gallery
 
